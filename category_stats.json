@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T05:44:47.063414",
-  "total_articles": 416,
+  "generated_at": "2026-11-28T14:51:47.277396",
+  "total_articles": 417,
   "by_category": {
-    "General": 386,
+    "General": 387,
     "Hardware & Chips": 2,
     "AI & Tech": 7,
     "Gadgets": 9,
@@ -11,6 +11,6 @@
   },
   "top_sources": {
     "Google News": 395,
-    "Wikipedia": 21
+    "Wikipedia": 22
   }
 }
